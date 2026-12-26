@@ -1,0 +1,11 @@
+{
+  "A": "JNCE_2021245_36C00054_V01",
+  "withheld": "JNCE_2021245_36C00055_V01",
+  "C": "JNCE_2021245_36C00057_V01",
+  "fraction": 0.48314606741573035,
+  "common_fraction": 0.07595621744791667,
+  "trajectory": "C2 sampled",
+  "method": "consistent flow",
+  "mae_dn": 6.86,
+  "blend_mae_dn": 6.8
+}
